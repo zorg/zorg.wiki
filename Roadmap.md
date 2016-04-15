@@ -6,6 +6,7 @@
 
 ### Intermediate
 - Implement MQTT and websocket APIs: https://github.com/hybridgroup/cppp-io.js
+- Create a web adapter that allows one device to control another using the HTTP API
 
 ### Far Future
 - 
