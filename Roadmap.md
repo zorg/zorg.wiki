@@ -5,7 +5,7 @@
 
 - New adapters
   - Windows 10 IoT
-  - Raspberry Pi
+  - Raspberry Pi ([in progress](https://github.com/zorg/zorg-raspi))
 
 ### Intermediate
 
